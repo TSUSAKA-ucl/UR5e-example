@@ -1,0 +1,186 @@
+<!DOCTYPE MeshLabDocument>
+<MeshLabProject>
+ <MeshGroup>
+  <MLMesh label="convex_000.ply" filename="convex_000.ply" visible="0">
+   <MLMatrix44>
+1 0 0 0 
+0 1 0 0 
+0 0 1 0 
+0 0 0 1 
+</MLMatrix44>
+   <RenderingOption pointSize="3" boxColor="234 234 234 255" pointColor="131 149 69 255" wireColor="64 64 64 255" solidColor="192 192 192 255" wireWidth="1">100001000100000000000000000001010100100010100000000100111011110000001001</RenderingOption>
+  </MLMesh>
+  <MLMesh label="convex_001.ply" filename="convex_001.ply" visible="0">
+   <MLMatrix44>
+1 0 0 0 
+0 1 0 0 
+0 0 1 0 
+0 0 0 1 
+</MLMatrix44>
+   <RenderingOption pointSize="3" boxColor="234 234 234 255" pointColor="131 149 69 255" wireColor="64 64 64 255" solidColor="192 192 192 255" wireWidth="1">100001000100000000000000000001010100100010100000000100111011110000001001</RenderingOption>
+  </MLMesh>
+  <MLMesh label="convex_002.ply" filename="convex_002.ply" visible="0">
+   <MLMatrix44>
+1 0 0 0 
+0 1 0 0 
+0 0 1 0 
+0 0 0 1 
+</MLMatrix44>
+   <RenderingOption pointSize="3" boxColor="234 234 234 255" pointColor="131 149 69 255" wireColor="64 64 64 255" solidColor="192 192 192 255" wireWidth="1">100001000100000000000000000001010100100010100000000100111011110000001001</RenderingOption>
+  </MLMesh>
+  <MLMesh label="convex_003.ply" filename="convex_003.ply" visible="1">
+   <MLMatrix44>
+1 0 0 0 
+0 1 0 0 
+0 0 1 0 
+0 0 0 1 
+</MLMatrix44>
+   <RenderingOption pointSize="3" boxColor="234 234 234 255" pointColor="131 149 69 255" wireColor="64 64 64 255" solidColor="192 192 192 255" wireWidth="1">100001000100000000000000000001010100100010100000000100111011110000001001</RenderingOption>
+  </MLMesh>
+  <MLMesh label="convex_004.ply" filename="convex_004.ply" visible="1">
+   <MLMatrix44>
+1 0 0 0 
+0 1 0 0 
+0 0 1 0 
+0 0 0 1 
+</MLMatrix44>
+   <RenderingOption pointSize="3" boxColor="234 234 234 255" pointColor="131 149 69 255" wireColor="64 64 64 255" solidColor="192 192 192 255" wireWidth="1">100001000100000000000000000001010100100010100000000100111011110000001001</RenderingOption>
+  </MLMesh>
+  <MLMesh label="convex_005.ply" filename="convex_005.ply" visible="0">
+   <MLMatrix44>
+1 0 0 0 
+0 1 0 0 
+0 0 1 0 
+0 0 0 1 
+</MLMatrix44>
+   <RenderingOption pointSize="3" boxColor="234 234 234 255" pointColor="131 149 69 255" wireColor="64 64 64 255" solidColor="192 192 192 255" wireWidth="1">100001000100000000000000000001010100100010100000000100111011110000001001</RenderingOption>
+  </MLMesh>
+  <MLMesh label="convex_006.ply" filename="convex_006.ply" visible="0">
+   <MLMatrix44>
+1 0 0 0 
+0 1 0 0 
+0 0 1 0 
+0 0 0 1 
+</MLMatrix44>
+   <RenderingOption pointSize="3" boxColor="234 234 234 255" pointColor="131 149 69 255" wireColor="64 64 64 255" solidColor="192 192 192 255" wireWidth="1">100001000100000000000000000001010100100010100000000100111011110000001001</RenderingOption>
+  </MLMesh>
+  <MLMesh label="convex_007.ply" filename="convex_007.ply" visible="0">
+   <MLMatrix44>
+1 0 0 0 
+0 1 0 0 
+0 0 1 0 
+0 0 0 1 
+</MLMatrix44>
+   <RenderingOption pointSize="3" boxColor="234 234 234 255" pointColor="131 149 69 255" wireColor="64 64 64 255" solidColor="192 192 192 255" wireWidth="1">100001000100000000000000000001010100100010100000000100111011110000001001</RenderingOption>
+  </MLMesh>
+  <MLMesh label="convex_008.ply" filename="convex_008.ply" visible="0">
+   <MLMatrix44>
+1 0 0 0 
+0 1 0 0 
+0 0 1 0 
+0 0 0 1 
+</MLMatrix44>
+   <RenderingOption pointSize="3" boxColor="234 234 234 255" pointColor="131 149 69 255" wireColor="64 64 64 255" solidColor="192 192 192 255" wireWidth="1">100001000100000000000000000001010100100010100000000100111011110000001001</RenderingOption>
+  </MLMesh>
+  <MLMesh label="convex_009.ply" filename="convex_009.ply" visible="0">
+   <MLMatrix44>
+1 0 0 0 
+0 1 0 0 
+0 0 1 0 
+0 0 0 1 
+</MLMatrix44>
+   <RenderingOption pointSize="3" boxColor="234 234 234 255" pointColor="131 149 69 255" wireColor="64 64 64 255" solidColor="192 192 192 255" wireWidth="1">100001000100000000000000000001010100100010100000000100111011110000001001</RenderingOption>
+  </MLMesh>
+  <MLMesh label="convex_010.ply" filename="convex_010.ply" visible="0">
+   <MLMatrix44>
+1 0 0 0 
+0 1 0 0 
+0 0 1 0 
+0 0 0 1 
+</MLMatrix44>
+   <RenderingOption pointSize="3" boxColor="234 234 234 255" pointColor="131 149 69 255" wireColor="64 64 64 255" solidColor="192 192 192 255" wireWidth="1">100001000100000000000000000001010100100010100000000100111011110000001001</RenderingOption>
+  </MLMesh>
+  <MLMesh label="convex_011.ply" filename="convex_011.ply" visible="0">
+   <MLMatrix44>
+1 0 0 0 
+0 1 0 0 
+0 0 1 0 
+0 0 0 1 
+</MLMatrix44>
+   <RenderingOption pointSize="3" boxColor="234 234 234 255" pointColor="131 149 69 255" wireColor="64 64 64 255" solidColor="192 192 192 255" wireWidth="1">100001000100000000000000000001010100100010100000000100111011110000001001</RenderingOption>
+  </MLMesh>
+  <MLMesh label="convex_012.ply" filename="convex_012.ply" visible="0">
+   <MLMatrix44>
+1 0 0 0 
+0 1 0 0 
+0 0 1 0 
+0 0 0 1 
+</MLMatrix44>
+   <RenderingOption pointSize="3" boxColor="234 234 234 255" pointColor="131 149 69 255" wireColor="64 64 64 255" solidColor="192 192 192 255" wireWidth="1">100001000100000000000000000001010100100010100000000100111011110000001001</RenderingOption>
+  </MLMesh>
+  <MLMesh label="convex_013.ply" filename="convex_013.ply" visible="0">
+   <MLMatrix44>
+1 0 0 0 
+0 1 0 0 
+0 0 1 0 
+0 0 0 1 
+</MLMatrix44>
+   <RenderingOption pointSize="3" boxColor="234 234 234 255" pointColor="131 149 69 255" wireColor="64 64 64 255" solidColor="192 192 192 255" wireWidth="1">100001000100000000000000000001010100100010100000000100111011110000001001</RenderingOption>
+  </MLMesh>
+  <MLMesh label="convex_014.ply" filename="convex_014.ply" visible="0">
+   <MLMatrix44>
+1 0 0 0 
+0 1 0 0 
+0 0 1 0 
+0 0 0 1 
+</MLMatrix44>
+   <RenderingOption pointSize="3" boxColor="234 234 234 255" pointColor="131 149 69 255" wireColor="64 64 64 255" solidColor="192 192 192 255" wireWidth="1">100001000100000000000000000001010100100010100000000100111011110000001001</RenderingOption>
+  </MLMesh>
+  <MLMesh label="convex_015.ply" filename="convex_015.ply" visible="0">
+   <MLMatrix44>
+1 0 0 0 
+0 1 0 0 
+0 0 1 0 
+0 0 0 1 
+</MLMatrix44>
+   <RenderingOption pointSize="3" boxColor="234 234 234 255" pointColor="131 149 69 255" wireColor="64 64 64 255" solidColor="192 192 192 255" wireWidth="1">100001000100000000000000000001010100100010100000000100111011110000001001</RenderingOption>
+  </MLMesh>
+  <MLMesh label="convex_016.ply" filename="convex_016.ply" visible="0">
+   <MLMatrix44>
+1 0 0 0 
+0 1 0 0 
+0 0 1 0 
+0 0 0 1 
+</MLMatrix44>
+   <RenderingOption pointSize="3" boxColor="234 234 234 255" pointColor="131 149 69 255" wireColor="64 64 64 255" solidColor="192 192 192 255" wireWidth="1">100001000100000000000000000001010100100010100000000100111011110000001001</RenderingOption>
+  </MLMesh>
+  <MLMesh label="convex_017.ply" filename="convex_017.ply" visible="0">
+   <MLMatrix44>
+1 0 0 0 
+0 1 0 0 
+0 0 1 0 
+0 0 0 1 
+</MLMatrix44>
+   <RenderingOption pointSize="3" boxColor="234 234 234 255" pointColor="131 149 69 255" wireColor="64 64 64 255" solidColor="192 192 192 255" wireWidth="1">100001000100000000000000000001010100100010100000000100111011110000001001</RenderingOption>
+  </MLMesh>
+  <MLMesh label="convex_018.ply" filename="convex_018.ply" visible="0">
+   <MLMatrix44>
+1 0 0 0 
+0 1 0 0 
+0 0 1 0 
+0 0 0 1 
+</MLMatrix44>
+   <RenderingOption pointSize="3" boxColor="234 234 234 255" pointColor="131 149 69 255" wireColor="64 64 64 255" solidColor="192 192 192 255" wireWidth="1">100001000100000000000000000001010100100010100000000100111011110000001001</RenderingOption>
+  </MLMesh>
+  <MLMesh label="convex_019.ply" filename="convex_019.ply" visible="0">
+   <MLMatrix44>
+1 0 0 0 
+0 1 0 0 
+0 0 1 0 
+0 0 0 1 
+</MLMatrix44>
+   <RenderingOption pointSize="3" boxColor="234 234 234 255" pointColor="131 149 69 255" wireColor="64 64 64 255" solidColor="192 192 192 255" wireWidth="1">100001000100000000000000000001010100100010100000000100111011110000001001</RenderingOption>
+  </MLMesh>
+ </MeshGroup>
+ <RasterGroup/>
+</MeshLabProject>

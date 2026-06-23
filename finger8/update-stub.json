@@ -1,0 +1,152 @@
+{
+  "link6": {
+    "visual": [
+      {
+        "geometry": {
+          "mesh": {
+            "$": {
+              "filename": "link6.gltf"
+            }
+          }
+        },
+        "origin": {
+          "$": {
+            "xyz": [
+              0,
+              0,
+              0
+            ],
+            "rpy": [
+              1.5707963267948966,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "geometry": {
+          "mesh": {
+            "$": {
+              "filename": "link6.bbox.gltf"
+            }
+          }
+        },
+        "origin": {
+          "$": {
+            "xyz": [
+              0,
+              0,
+              0
+            ],
+            "rpy": [
+              1.5707963267948966,
+              0,
+              0
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "gripper_base": {
+    "visual": [
+      {
+        "geometry": {
+          "mesh": {
+            "$": {
+              "filename": "gripper_base.gltf"
+            }
+          }
+        },
+        "origin": {
+          "$": {
+            "xyz": [
+              0,
+              0,
+              0
+            ],
+            "rpy": [
+              1.5707963267948966,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "geometry": {
+          "mesh": {
+            "$": {
+              "filename": "gripper_base.bbox.gltf"
+            }
+          }
+        },
+        "origin": {
+          "$": {
+            "xyz": [
+              0,
+              0,
+              0
+            ],
+            "rpy": [
+              1.5707963267948966,
+              0,
+              0
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "link8": {
+    "visual": [
+      {
+        "geometry": {
+          "mesh": {
+            "$": {
+              "filename": "link8.gltf"
+            }
+          }
+        },
+        "origin": {
+          "$": {
+            "xyz": [
+              0,
+              0,
+              0
+            ],
+            "rpy": [
+              1.5707963267948966,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "geometry": {
+          "mesh": {
+            "$": {
+              "filename": "link8.bbox.gltf"
+            }
+          }
+        },
+        "origin": {
+          "$": {
+            "xyz": [
+              0,
+              0,
+              0
+            ],
+            "rpy": [
+              1.5707963267948966,
+              0,
+              0
+            ]
+          }
+        }
+      }
+    ]
+  }
+}

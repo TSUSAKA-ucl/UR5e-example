@@ -1,0 +1,10 @@
+[
+  [ "base_link_1.bbox.ply",  "base_link_2.bbox.ply"],
+  [ "link1_1.bbox.ply",  "link1_2.bbox.ply"],
+  [ "link2_1.bbox.ply",  "link2_2.bbox.ply"],
+  [ "link3_1.bbox.ply",  "link3_2.bbox.ply"],
+  [ "link4_1.bbox.ply"],
+  [ "link5_1.bbox.ply",  "link5_2.bbox.ply"],
+  [],
+  [ "gripper_base_1.bbox.ply", "gripper_base_2.bbox.ply"]
+]

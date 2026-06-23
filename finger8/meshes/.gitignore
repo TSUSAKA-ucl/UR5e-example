@@ -1,0 +1,6 @@
+*.STL
+*.stl
+*.obj
+*.wrl
+out/*.gltf
+out/*.bin

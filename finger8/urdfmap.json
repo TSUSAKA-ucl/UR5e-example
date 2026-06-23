@@ -1,0 +1,361 @@
+{
+  "joint1": {
+    "$": {
+      "name": "joint1",
+      "type": "revolute"
+    },
+    "parent": {
+      "$": {
+        "link": "base_link"
+      }
+    },
+    "child": {
+      "$": {
+        "link": "link1"
+      }
+    },
+    "axis": {
+      "$": {
+        "xyz": [
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    "limit": {
+      "$": {
+        "lower": -2.618,
+        "upper": 2.618,
+        "effort": 100,
+        "velocity": 5
+      }
+    },
+    "origin": {
+      "$": {
+        "xyz": [
+          0,
+          0,
+          0.123
+        ],
+        "rpy": [
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "joint2": {
+    "$": {
+      "name": "joint2",
+      "type": "revolute"
+    },
+    "parent": {
+      "$": {
+        "link": "link1"
+      }
+    },
+    "child": {
+      "$": {
+        "link": "link2"
+      }
+    },
+    "axis": {
+      "$": {
+        "xyz": [
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    "limit": {
+      "$": {
+        "lower": 0,
+        "upper": 3.14,
+        "effort": 100,
+        "velocity": 5
+      }
+    },
+    "origin": {
+      "$": {
+        "xyz": [
+          0,
+          0,
+          0
+        ],
+        "rpy": [
+          -1.5707999661323093,
+          0.000006848756784629015,
+          -3.0056926535639628
+        ]
+      }
+    }
+  },
+  "joint3": {
+    "$": {
+      "name": "joint3",
+      "type": "revolute"
+    },
+    "parent": {
+      "$": {
+        "link": "link2"
+      }
+    },
+    "child": {
+      "$": {
+        "link": "link3"
+      }
+    },
+    "axis": {
+      "$": {
+        "xyz": [
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    "limit": {
+      "$": {
+        "lower": -2.967,
+        "upper": 0,
+        "effort": 100,
+        "velocity": 5
+      }
+    },
+    "origin": {
+      "$": {
+        "xyz": [
+          0.28503,
+          0,
+          0
+        ],
+        "rpy": [
+          0,
+          0,
+          -1.7939
+        ]
+      }
+    }
+  },
+  "joint4": {
+    "$": {
+      "name": "joint4",
+      "type": "revolute"
+    },
+    "parent": {
+      "$": {
+        "link": "link3"
+      }
+    },
+    "child": {
+      "$": {
+        "link": "link4"
+      }
+    },
+    "axis": {
+      "$": {
+        "xyz": [
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    "limit": {
+      "$": {
+        "lower": -1.745,
+        "upper": 1.745,
+        "effort": 100,
+        "velocity": 5
+      }
+    },
+    "origin": {
+      "$": {
+        "xyz": [
+          -0.021984,
+          -0.25075,
+          0
+        ],
+        "rpy": [
+          1.5708,
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "joint5": {
+    "$": {
+      "name": "joint5",
+      "type": "revolute"
+    },
+    "parent": {
+      "$": {
+        "link": "link4"
+      }
+    },
+    "child": {
+      "$": {
+        "link": "link5"
+      }
+    },
+    "axis": {
+      "$": {
+        "xyz": [
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    "limit": {
+      "$": {
+        "lower": -1.22,
+        "upper": 1.22,
+        "effort": 100,
+        "velocity": 5
+      }
+    },
+    "origin": {
+      "$": {
+        "xyz": [
+          0,
+          0,
+          0
+        ],
+        "rpy": [
+          -1.5708,
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "joint6": {
+    "$": {
+      "name": "joint6",
+      "type": "revolute"
+    },
+    "parent": {
+      "$": {
+        "link": "link5"
+      }
+    },
+    "child": {
+      "$": {
+        "link": "link6"
+      }
+    },
+    "axis": {
+      "$": {
+        "xyz": [
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    "limit": {
+      "$": {
+        "lower": -2.0944,
+        "upper": 2.0944,
+        "effort": 100,
+        "velocity": 3
+      }
+    },
+    "origin": {
+      "$": {
+        "xyz": [
+          0.000088259,
+          -0.091,
+          0
+        ],
+        "rpy": [
+          1.5708,
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "joint6_to_gripper_base": {
+    "$": {
+      "name": "joint6_to_gripper_base",
+      "type": "fixed"
+    },
+    "parent": {
+      "$": {
+        "link": "link6"
+      }
+    },
+    "child": {
+      "$": {
+        "link": "gripper_base"
+      }
+    },
+    "origin": {
+      "$": {
+        "xyz": [
+          0,
+          0,
+          0
+        ],
+        "rpy": [
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "joint8": {
+    "$": {
+      "name": "joint8",
+      "type": "prismatic"
+    },
+    "parent": {
+      "$": {
+        "link": "gripper_base"
+      }
+    },
+    "child": {
+      "$": {
+        "link": "link8"
+      }
+    },
+    "axis": {
+      "$": {
+        "xyz": [
+          0,
+          0,
+          -1
+        ]
+      }
+    },
+    "limit": {
+      "$": {
+        "lower": -0.035,
+        "upper": 0,
+        "effort": 10,
+        "velocity": 1
+      }
+    },
+    "origin": {
+      "$": {
+        "xyz": [
+          0,
+          0,
+          0.1358
+        ],
+        "rpy": [
+          -1.5708000000000002,
+          0.000007346410206660107,
+          -3.1415926535628085
+        ]
+      }
+    }
+  }
+}

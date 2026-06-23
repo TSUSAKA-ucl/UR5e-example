@@ -1,0 +1,81 @@
+{
+  "links": [
+    {
+      "name": "base_link"
+    },
+    {
+      "name": "link1"
+    },
+    {
+      "name": "link2"
+    },
+    {
+      "name": "link3"
+    },
+    {
+      "name": "link4"
+    },
+    {
+      "name": "link5"
+    },
+    {
+      "name": "link6"
+    },
+    {
+      "name": "gripper_base"
+    },
+    {
+      "name": "link8"
+    }
+  ],
+  "joints": [
+    {
+      "name": "joint1",
+      "type": "revolute",
+      "parent": "base_link",
+      "child": "link1"
+    },
+    {
+      "name": "joint2",
+      "type": "revolute",
+      "parent": "link1",
+      "child": "link2"
+    },
+    {
+      "name": "joint3",
+      "type": "revolute",
+      "parent": "link2",
+      "child": "link3"
+    },
+    {
+      "name": "joint4",
+      "type": "revolute",
+      "parent": "link3",
+      "child": "link4"
+    },
+    {
+      "name": "joint5",
+      "type": "revolute",
+      "parent": "link4",
+      "child": "link5"
+    },
+    {
+      "name": "joint6",
+      "type": "revolute",
+      "parent": "link5",
+      "child": "link6"
+    },
+    {
+      "name": "joint6_to_gripper_base",
+      "type": "fixed",
+      "parent": "link6",
+      "child": "gripper_base"
+    },
+    {
+      "name": "joint8",
+      "type": "prismatic",
+      "parent": "gripper_base",
+      "child": "link8"
+    }
+  ]
+}

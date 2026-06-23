@@ -1,0 +1,352 @@
+{
+  "base_link": {
+    "visual": [
+      {
+        "geometry": {
+          "mesh": {
+            "$": {
+              "filename": "base_link.gltf"
+            }
+          }
+        },
+        "origin": {
+          "$": {
+            "xyz": [
+              0,
+              0,
+              0
+            ],
+            "rpy": [
+              1.5707963267948966,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "geometry": {
+          "mesh": {
+            "$": {
+              "filename": "base_link.bbox.gltf"
+            }
+          }
+        },
+        "origin": {
+          "$": {
+            "xyz": [
+              0,
+              0,
+              0
+            ],
+            "rpy": [
+              1.5707963267948966,
+              0,
+              0
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "link1": {
+    "visual": [
+      {
+        "geometry": {
+          "mesh": {
+            "$": {
+              "filename": "link1.gltf"
+            }
+          }
+        },
+        "origin": {
+          "$": {
+            "xyz": [
+              0,
+              0,
+              0
+            ],
+            "rpy": [
+              1.5707963267948966,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "geometry": {
+          "mesh": {
+            "$": {
+              "filename": "link1.bbox.gltf"
+            }
+          }
+        },
+        "origin": {
+          "$": {
+            "xyz": [
+              0,
+              0,
+              0
+            ],
+            "rpy": [
+              1.5707963267948966,
+              0,
+              0
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "link2": {
+    "visual": [
+      {
+        "geometry": {
+          "mesh": {
+            "$": {
+              "filename": "link2.gltf"
+            }
+          }
+        },
+        "origin": {
+          "$": {
+            "xyz": [
+              0,
+              0,
+              0
+            ],
+            "rpy": [
+              1.5707963267948966,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "geometry": {
+          "mesh": {
+            "$": {
+              "filename": "link2.bbox.gltf"
+            }
+          }
+        },
+        "origin": {
+          "$": {
+            "xyz": [
+              0,
+              0,
+              0
+            ],
+            "rpy": [
+              1.5707963267948966,
+              0,
+              0
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "link3": {
+    "visual": [
+      {
+        "geometry": {
+          "mesh": {
+            "$": {
+              "filename": "link3.gltf"
+            }
+          }
+        },
+        "origin": {
+          "$": {
+            "xyz": [
+              0,
+              0,
+              0
+            ],
+            "rpy": [
+              1.5707963267948966,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "geometry": {
+          "mesh": {
+            "$": {
+              "filename": "link3.bbox.gltf"
+            }
+          }
+        },
+        "origin": {
+          "$": {
+            "xyz": [
+              0,
+              0,
+              0
+            ],
+            "rpy": [
+              1.5707963267948966,
+              0,
+              0
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "link4": {
+    "visual": [
+      {
+        "geometry": {
+          "mesh": {
+            "$": {
+              "filename": "link4.gltf"
+            }
+          }
+        },
+        "origin": {
+          "$": {
+            "xyz": [
+              0,
+              0,
+              0
+            ],
+            "rpy": [
+              1.5707963267948966,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "geometry": {
+          "mesh": {
+            "$": {
+              "filename": "link4.bbox.gltf"
+            }
+          }
+        },
+        "origin": {
+          "$": {
+            "xyz": [
+              0,
+              0,
+              0
+            ],
+            "rpy": [
+              1.5707963267948966,
+              0,
+              0
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "link5": {
+    "visual": [
+      {
+        "geometry": {
+          "mesh": {
+            "$": {
+              "filename": "link5.gltf"
+            }
+          }
+        },
+        "origin": {
+          "$": {
+            "xyz": [
+              0,
+              0,
+              0
+            ],
+            "rpy": [
+              1.5707963267948966,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "geometry": {
+          "mesh": {
+            "$": {
+              "filename": "link5.bbox.gltf"
+            }
+          }
+        },
+        "origin": {
+          "$": {
+            "xyz": [
+              0,
+              0,
+              0
+            ],
+            "rpy": [
+              1.5707963267948966,
+              0,
+              0
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "link6": {
+    "visual": [
+      {
+        "geometry": {
+          "mesh": {
+            "$": {
+              "filename": "link6.gltf"
+            }
+          }
+        },
+        "origin": {
+          "$": {
+            "xyz": [
+              0,
+              0,
+              0
+            ],
+            "rpy": [
+              1.5707963267948966,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "geometry": {
+          "mesh": {
+            "$": {
+              "filename": "link6.bbox.gltf"
+            }
+          }
+        },
+        "origin": {
+          "$": {
+            "xyz": [
+              0,
+              0,
+              0
+            ],
+            "rpy": [
+              1.5707963267948966,
+              0,
+              0
+            ]
+          }
+        }
+      }
+    ]
+  }
+}

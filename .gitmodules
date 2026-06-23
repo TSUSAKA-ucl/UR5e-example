@@ -1,0 +1,10 @@
+[submodule "robot-assets"]
+	path = robot-assets
+	url = https://github.com/TSUSAKA-ucl/robot-assets.git
+[submodule "cd-config-generation"]
+	path = cd-config-generation
+	url = https://github.com/TSUSAKA-ucl/cd-config-generation.git
+[submodule "ros2_ws/src/piper_ros"]
+	path = ros2_ws/src/piper_ros
+	url = https://github.com/agilexrobotics/piper_ros
+	branch = humble
