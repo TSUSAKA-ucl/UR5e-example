@@ -1,6 +1,6 @@
 {
   "name": "@ucl-nuee/piper",
-  "version": "1.1.1",
+  "version": "1.2.0",
   "files": [
 "public/piper-finger7/gripper_base.bin",
 "public/piper-finger7/gripper_base.gltf",
@@ -35,6 +35,8 @@
 "public/piper/link6.bin",
 "public/piper/link6.gltf",
 "public/piper/linkmap.json",
+"public/piper/shapes.json",
+"public/piper/testPairs.json",
 "public/piper/update.json",
 "public/piper/urdf.json"
   ],
