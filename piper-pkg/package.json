@@ -1,6 +1,6 @@
 {
   "name": "@ucl-nuee/piper",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "files": [
 "public/piper-finger7/gripper_base.bin",
 "public/piper-finger7/gripper_base.gltf",
@@ -22,6 +22,12 @@
 "public/piper-finger8/urdf.json",
 "public/piper/base_link.bin",
 "public/piper/base_link.gltf",
+"public/piper/gripper_base.bin",
+"public/piper/gripper_base.gltf",
+"public/piper/gripper_base_1.bbox.bin",
+"public/piper/gripper_base_1.bbox.gltf",
+"public/piper/gripper_base_2.bbox.bin",
+"public/piper/gripper_base_2.bbox.gltf",
 "public/piper/link1.bin",
 "public/piper/link1.gltf",
 "public/piper/link2.bin",

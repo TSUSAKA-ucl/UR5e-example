@@ -10,6 +10,8 @@ ls -1 public/*/* |\
 ls -1 public/*/* |tail -1 |sed -e 's/^/"/;s/$/"/' >> "$TmpFile"
 echo '  ],' >> "$TmpFile"
 cat package.json |\
+    sed -e '/"files":/,/^ *\] *, *$/d' \
+	-e '/^[ \t]*"name":.*,/s|^\([^"]*"name"[ \t]*:[ \t]*"\)@ucl-nuee/\([^"]*".*\)$|\1\2|' |\
 sed -e '/^[ \t]*"name":.*,/s|^\([^"]*"name"[ \t]*:[ \t]*"\)\([^"]*".*\)$|\1@ucl-nuee/\2|' |\
 sed -e ':loop' -e '/,/!{N;b loop' -e '}'  \
     -e '/"version"/r'"$TmpFile" \
